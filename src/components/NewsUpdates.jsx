@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Bell, Calendar, ChevronRight, Sparkles, X, ShieldAlert, Cpu, Award, ArrowRight } from 'lucide-react';
+import { acupuncture, shop, cupping } from '../media';
 
 export default function NewsUpdates({ onViewMore }) {
   const [activeNews, setActiveNews] = useState(null);
@@ -15,7 +16,7 @@ export default function NewsUpdates({ onViewMore }) {
       title: 'Expanded Acupuncture & Moxibustion Suite in Hargeisa',
       summary: 'Traditional Chinese Medical Center enhances patient capacity for specialized acupuncture and thermal moxibustion therapy.',
       content: `We are pleased to announce the opening of our upgraded therapeutic suite in Hargeisa, Somalia Horn of Africa. Designed for optimal peace of mind and sterile relaxation, our dedicated treatment rooms feature ergonomic consultation layouts for painless needle therapy, specialized cupping sessions, and individual herbal consultations.`,
-      image: '/images/acupuncture.png',
+      image: acupuncture,
       tag: 'New Facility'
     },
     {
@@ -27,7 +28,7 @@ export default function NewsUpdates({ onViewMore }) {
       title: 'Direct WhatsApp Booking Channel Introduced (+252 63 88 88 131)',
       summary: 'Patients across Hargeisa and Somalia Horn of Africa can now schedule consultations instantly via our official WhatsApp channel.',
       content: `To ensure seamless communication and immediate care coordination, visitors can now contact our clinical reception team directly on WhatsApp (+252 63 88 88 131). Get instant responses regarding session availability, traditional treatment preparation, and consultation advice.`,
-      image: '/images/shop.png',
+      image: shop,
       tag: 'Digital Channel'
     },
     {
@@ -39,7 +40,7 @@ export default function NewsUpdates({ onViewMore }) {
       title: 'Holistic Health & Pain Management Awareness Drive',
       summary: 'Offering personalized pulse assessments and educational consultations on natural pain relief and wellness.',
       content: `As part of our commitment to public health in Somalia and the Horn of Africa, Traditional Chinese Medical Center is hosting weekly wellness guidance sessions. Learn how acupuncture, herbal remedies, and cupping therapy can alleviate chronic back pain, joint stiffness, and stress naturally.`,
-      image: '/images/cupping.png',
+      image: cupping,
       tag: 'Community'
     }
   ];

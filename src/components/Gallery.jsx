@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Maximize2, X } from 'lucide-react';
+import { shop, img1, img2, img3, img4, hero } from '../media';
 
 export default function Gallery() {
   const [filter, setFilter] = useState('all');
@@ -10,35 +11,35 @@ export default function Gallery() {
     {
       id: 1,
       category: 'clinic',
-      image: '/images/shop.png',
+      image: shop,
       title: 'Traditional Medical Center Reception & Lounge',
       tag: 'Clinic Reception'
     },
     {
       id: 2,
       category: 'acupuncture',
-      image: '/images/1.png',
+      image: img1,
       title: 'Specialized Acupuncture Treatment Suite',
       tag: 'Acupuncture Care'
     },
     {
       id: 3,
       category: 'acupuncture',
-      image: '/images/2.png',
+      image: img2,
       title: 'Sterile Needles & Moxibustion Setup',
       tag: 'Therapeutic Protocol'
     },
     {
       id: 4,
       category: 'herbal',
-      image: '/images/3.png',
+      image: img3,
       title: 'Personalized Chinese Botanical Formulations',
       tag: 'Herbal Medicine'
     },
     {
       id: 5,
       category: 'acupuncture',
-      image: '/images/4.png',
+      image: img4,
       title: 'Cupping Therapy (Hijama) & Acupressure Session',
       tag: 'Hijama & Massage'
     },

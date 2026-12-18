@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { BookOpen, Clock, User, ArrowRight, X, Sparkles, CheckCircle2, Bookmark } from 'lucide-react';
+import { acupuncture, herbal, cupping } from '../media';
 
 export default function Blog({ onViewMore }) {
     const [selectedPost, setSelectedPost] = useState(null);
@@ -13,7 +14,7 @@ export default function Blog({ onViewMore }) {
             readTime: '4 min read',
             author: 'TCM Specialist Team',
             date: 'Sep 28, 2026',
-            image: '/images/acupuncture.png',
+            image: acupuncture,
             excerpt: 'Discover how fine needle stimulation along body meridians relieves chronic pain, tension, and nervous system imbalances.',
             content: [
                 'Acupuncture has been practiced for thousands of years as a core pillar of Traditional Chinese Medicine. By gently inserting sterile, hair-thin needles into precise meridian points, acupuncture stimulates natural endorphin release and restores smooth energy flow (Qi).',
@@ -31,7 +32,7 @@ export default function Blog({ onViewMore }) {
             readTime: '5 min read',
             author: 'TCM Specialist Team',
             date: 'Aug 19, 2026',
-            image: '/images/herbal.png',
+            image: herbal,
             excerpt: 'Learn how custom botanical formulations address internal organ imbalances and support long-term recovery.',
             content: [
                 'Traditional Chinese Herbal Medicine treats the underlying cause of health issues rather than just suppressing isolated symptoms. Botanical formulas combine synergistically to restore internal organ balance.',
@@ -47,7 +48,7 @@ export default function Blog({ onViewMore }) {
             readTime: '4 min read',
             author: 'TCM Specialist Team',
             date: 'Jul 30, 2026',
-            image: '/images/cupping.png',
+            image: cupping,
             excerpt: 'Explore how therapeutic vacuum cupping releases deep muscle knots, enhances micro-circulation, and cleanses toxins.',
             content: [
                 'Therapeutic cupping (Hijama) utilizes gentle suction cups applied to target acupuncture regions on the back and shoulders.',
